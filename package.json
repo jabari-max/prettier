@@ -32,7 +32,7 @@
     "bin"
   ],
   "dependencies": {
-    "@angular/compiler": "20.0.0",
+    "@angular/compiler": "20.3.18",
     "@babel/code-frame": "7.27.1",
     "@babel/parser": "7.27.3",
     "@babel/types": "7.27.3",
@@ -53,7 +53,7 @@
     "css-units-list": "2.1.0",
     "dashify": "2.0.0",
     "deno-path-from-file-url": "0.0.2",
-    "diff": "8.0.2",
+    "diff": "8.0.3",
     "editorconfig": "0.15.3",
     "emoji-regex": "10.4.0",
     "escape-string-regexp": "5.0.0",
@@ -98,7 +98,7 @@
     "remark-parse": "8.0.3",
     "sdbm": "2.0.0",
     "search-closest": "1.1.0",
-    "smol-toml": "1.3.4",
+    "smol-toml": "1.6.1",
     "strip-ansi": "7.1.0",
     "to-fast-properties": "4.0.0",
     "trim-newlines": "5.0.0",
@@ -108,7 +108,7 @@
     "url-or-path": "2.6.1",
     "vnopts": "2.0.2",
     "wcwidth.js": "2.0.0",
-    "yaml": "1.10.2",
+    "yaml": "1.10.3",
     "yaml-unist-parser": "2.0.5"
   },
   "devDependencies": {
@@ -155,7 +155,7 @@
     "pretty-ms": "9.2.0",
     "rollup-plugin-license": "3.6.0",
     "semver": "7.7.2",
-    "serialize-javascript": "6.0.2",
+    "serialize-javascript": "7.0.5",
     "snapshot-diff": "0.10.0",
     "tempy": "3.1.0",
     "tinybench": "4.0.1",
